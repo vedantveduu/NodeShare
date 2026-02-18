@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/static/css/main.ade1ff6e.css",
+    "main.js": "/static/js/main.ddf47372.js",
+    "static/js/453.1a45d9b2.chunk.js": "/static/js/453.1a45d9b2.chunk.js",
+    "static/media/coder.webp": "/static/media/coder.d6f487edfc3824ae7ebc.webp",
+    "static/media/globe.avif": "/static/media/globe.67c0336ba625619e8b8b.avif",
+    "static/media/source-code-pro-latin-ext-400-normal.woff": "/static/media/source-code-pro-latin-ext-400-normal.e458b56305c334a89337.woff",
+    "static/media/code.png": "/static/media/code.ba543046824467050943.png",
+    "static/media/logo.png": "/static/media/logo.781684b25c4274a8f555.png",
+    "static/media/source-code-pro-latin-ext-400-normal.woff2": "/static/media/source-code-pro-latin-ext-400-normal.0324c6e75caeb4cca122.woff2",
+    "static/media/source-code-pro-latin-400-normal.woff": "/static/media/source-code-pro-latin-400-normal.a0ae09cb3244e7584d31.woff",
+    "static/media/source-code-pro-latin-400-normal.woff2": "/static/media/source-code-pro-latin-400-normal.a198ef76cf902644a5d5.woff2",
+    "static/media/source-code-pro-cyrillic-400-normal.woff": "/static/media/source-code-pro-cyrillic-400-normal.319575c1cce292f16ae3.woff",
+    "static/media/source-code-pro-greek-400-normal.woff": "/static/media/source-code-pro-greek-400-normal.fd4c0ecd6853a0d5eb4c.woff",
+    "static/media/source-code-pro-cyrillic-400-normal.woff2": "/static/media/source-code-pro-cyrillic-400-normal.b652f9ea30ebb6d12c66.woff2",
+    "static/media/source-code-pro-vietnamese-400-normal.woff": "/static/media/source-code-pro-vietnamese-400-normal.0fa064e6878544270049.woff",
+    "static/media/source-code-pro-cyrillic-ext-400-normal.woff": "/static/media/source-code-pro-cyrillic-ext-400-normal.141a9dd3f00088b35098.woff",
+    "static/media/source-code-pro-greek-400-normal.woff2": "/static/media/source-code-pro-greek-400-normal.cf41752307444c7cc819.woff2",
+    "static/media/source-code-pro-vietnamese-400-normal.woff2": "/static/media/source-code-pro-vietnamese-400-normal.1b1abee58ac72ac7db52.woff2",
+    "static/media/source-code-pro-cyrillic-ext-400-normal.woff2": "/static/media/source-code-pro-cyrillic-ext-400-normal.e339020db94f61bb2490.woff2",
+    "static/media/source-code-pro-greek-ext-400-normal.woff": "/static/media/source-code-pro-greek-ext-400-normal.bb113dece90781dfdac7.woff",
+    "static/media/source-code-pro-greek-ext-400-normal.woff2": "/static/media/source-code-pro-greek-ext-400-normal.4a452edc93bddb2325ee.woff2",
+    "index.html": "/index.html",
+    "main.ade1ff6e.css.map": "/static/css/main.ade1ff6e.css.map",
+    "main.ddf47372.js.map": "/static/js/main.ddf47372.js.map",
+    "453.1a45d9b2.chunk.js.map": "/static/js/453.1a45d9b2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ade1ff6e.css",
+    "static/js/main.ddf47372.js"
+  ]
+}
